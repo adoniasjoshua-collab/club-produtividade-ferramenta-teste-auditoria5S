@@ -1,0 +1,764 @@
+﻿﻿﻿﻿﻿﻿﻿﻿:root {
+    --max-width: 1200px;
+    --accent-color: #0d6efd;
+    --accent-dark: #0a58ca;
+    --bg-soft: #f0f7ff; /* [MODIFICADO] Fundo com um tom azulado suave para o tema padrão */
+    --critico: #e53935;
+    --regular: #fb8c00;
+    --bom: #fdd835;
+    --excelente: #43a047;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f9f9f9;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: var(--bg-soft);
+    color: #1f2933;
+    min-height: 100vh;
+}
+
+a {
+    color: var(--accent-color);
+}
+
+.form-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2rem;
+}
+
+/* [CORREÇÃO] Garante que o cabeçalho seja responsivo em dispositivos móveis. */
+header {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os itens quebrem a linha se não houver espaço */
+    justify-content: space-between; /* Alinha o título à esquerda e o botão à direita */
+    align-items: center; /* Alinha verticalmente */
+    gap: 1rem; /* Espaçamento entre o título e o botão */
+}
+
+header,
+main,
+footer {
+    width: min(100%, var(--max-width));
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+.container {
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    border: 1px solid #ddd;
+}
+
+/* [CORRIGIDO] Seletor de botão genérico removido para evitar conflitos.
+   A estilização agora é aplicada via classes .btn, .btn-primary, etc. */
+/* button {
+    background: var(--accent-color);
+    color: #fff;
+    border: none;
+    padding: 0.85rem 1.5rem;
+    border-radius: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+} */
+
+/* button:hover {
+    background: var(--accent-dark);
+} */
+
+.grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.sensos-grid {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.senso {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.senso header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.senso .questoes {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.check-item {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+}
+
+.check-item input[type="checkbox"] {
+    width: 1.15rem;
+    height: 1.15rem;
+    margin-top: 0.25rem;
+}
+
+.check-item span {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.btn-concluir {
+    margin-top: 0.5rem;
+    align-self: flex-start;
+}
+
+.senso.bloqueada {
+    opacity: 0.5;
+    pointer-events: none;
+    filter: grayscale(0.4);
+}
+
+.senso.ativa {
+    border: 2px solid rgba(13, 110, 253, 0.15);
+}
+
+.senso.concluida {
+    background: #ecfdf3;
+    border: 2px solid #16a34a;
+    color: #0f5132;
+    position: relative;
+}
+
+.senso.concluida::after {
+    content: "✅";
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    font-size: 1.35rem;
+}
+
+.resultado-body {
+    background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 60%, #e2e8f0 100%);
+}
+
+.top-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn.ghost {
+    background: transparent;
+    color: var(--accent-color);
+    border: 1px solid rgba(13, 110, 253, 0.3);
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1.75rem;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+}
+
+.destaque header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.grafico-card header {
+    margin-bottom: 1rem;
+}
+
+.grafico-wrapper {
+    position: relative;
+    min-height: 320px;
+}
+
+.rodape {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 0.95rem;
+    color: #475569;
+}
+
+.links-extra {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.score-card {
+    border-radius: 12px;
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    padding: 1.25rem;
+    margin-top: 1rem;
+    box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.04);
+}
+
+.score-card.destaque {
+    margin-top: 0;
+    font-size: 1.05rem;
+}
+
+.score-card.destaque header span {
+    font-size: 1.35rem;
+}
+
+.alerta-ajuste {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 0.75rem;
+    font-size: 0.95rem;
+    color: #b45309;
+}
+
+.senso-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.senso-card {
+    border-radius: 12px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    padding: 1rem 1.2rem;
+    background: #fff;
+    box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.02);
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.senso-card small {
+    color: #475569;
+}
+
+.senso-card strong {
+    font-size: 1.15rem;
+}
+
+.senso-card.nivel-critico {
+    border-left: 4px solid #e53935;
+}
+
+.senso-card.nivel-regular {
+    border-left: 4px solid #fb8c00;
+}
+
+.senso-card.nivel-bom {
+    border-left: 4px solid #fdd835;
+}
+
+.senso-card.nivel-excelente {
+    border-left: 4px solid #43a047;
+}
+
+.analise-card-container h2 {
+    margin-bottom: 1rem;
+}
+
+.analise-detalhada {
+    display: grid;
+    gap: 1rem;
+    padding: 12px;
+    line-height: 1.5;
+}
+
+.analise-card {
+    border-radius: 12px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    padding: 1rem 1.25rem;
+    background: #fff;
+    box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.02);
+}
+
+.analise-card header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.analise-card header span {
+    font-weight: 600;
+}
+
+.analise-card.nivel-critico {
+    border-left: 4px solid #e53935;
+}
+
+.analise-card.nivel-regular {
+    border-left: 4px solid #fb8c00;
+}
+
+.analise-card.nivel-bom {
+    border-left: 4px solid #fdd835;
+}
+
+.analise-card.nivel-excelente {
+    border-left: 4px solid #43a047;
+}
+
+.analise-item {
+    border-radius: 12px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    padding: 1rem 1.25rem;
+    background: #fff;
+    box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.02);
+}
+
+.analise-item h3 {
+    color: #00bcd4;
+    margin-bottom: 6px;
+}
+
+.analise-item p {
+    margin: 4px 0;
+}
+
+.analise-item + hr {
+    border: none;
+    border-top: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.tag-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    border-radius: 999px;
+    padding: 0.15rem 0.65rem;
+    font-weight: 600;
+}
+
+.tag-ganho {
+    background: rgba(34, 197, 94, 0.15);
+    color: #15803d;
+}
+
+.tag-perda {
+    background: rgba(239, 68, 68, 0.15);
+    color: #b91c1c;
+}
+
+.score-card header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.score-card.nivel-critico {
+    border-color: #e53935;
+    background: rgba(229, 57, 53, 0.08);
+}
+
+.score-card.nivel-regular {
+    border-color: #fb8c00;
+    background: rgba(251, 140, 0, 0.08);
+}
+
+.score-card.nivel-bom {
+    border-color: #fdd835;
+    background: rgba(253, 216, 53, 0.12);
+}
+
+.score-card.nivel-excelente {
+    border-color: #43a047;
+    background: rgba(67, 160, 71, 0.08);
+}
+
+/* ============================================
+== NEW: Button System (additive)
+=============================================== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 2.375rem;
+    padding-inline: 0.875rem;
+    border-radius: 0.625rem;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    line-height: 1;
+    border: 1px solid transparent;
+    cursor: pointer;
+    user-select: none;
+    transition: box-shadow .2s ease, transform .05s ease, background-color .2s ease, border-color .2s ease;
+}
+
+.btn:focus, .btn:focus-visible {
+    outline: 2px solid var(--accent-color,#2563eb);
+    outline-offset: 2px;
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.btn[disabled], .btn.is-disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+.btn-primary {
+    background: var(--accent-color,#2563eb);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    filter: brightness(1.05);
+}
+
+.btn-primary:focus-visible {
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent-color,#2563eb) 25%, transparent);
+}
+
+.btn-secondary {
+    background: var(--surface,#f3f4f6);
+    color: var(--text-primary,#111827);
+    border-color: var(--border,#e5e7eb);
+}
+
+.btn-secondary:hover {
+    background: color-mix(in srgb, var(--surface,#f3f4f6) 90%, #000 10%);
+}
+
+/* [NOVO] Sistema de respostas com botões segmentados para o checklist. */
+.respostas-container {
+    display: flex;
+    flex-wrap: wrap; /* Garante que os botões quebrem a linha em telas pequenas */
+    gap: 0.75rem; /* [AUMENTADO] Espaçamento entre os botões para evitar sobreposição. */
+    margin-top: 0.75rem;
+    border-radius: 0.75rem;
+    padding: 4px;
+    background-color: var(--bg-soft, #f0f7ff);
+    border: 1px solid var(--border-color, #e5e7eb);
+    max-width: max-content; /* Impede que o container se estique desnecessariamente */
+}
+
+.respostas-container .resposta-item {
+    flex: 1 1 auto; /* Permite que os botões cresçam e encolham */
+    display: grid;
+    place-items: center;
+}
+
+.respostas-container input[type="radio"] {
+    /* Oculta o botão de rádio original, pois usaremos o label para a interação */
+    appearance: none;
+    -webkit-appearance: none;
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.respostas-container label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0.5rem 1rem; /* Espaçamento interno do botão */
+    border-radius: 0.5rem;
+    font-size: 0.875rem; /* Tamanho de fonte compacto */
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: center;
+    transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid transparent;
+    min-width: 60px; /* Largura mínima para consistência */
+}
+/* [MELHORIA] Alinha o ícone e o texto dentro do label. */
+.respostas-container label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem; /* Espaçamento entre o ícone e a sigla */
+}
+
+/* Estilos para o estado não selecionado */
+.respostas-container input[type="radio"] + label {
+    background-color: transparent;
+    color: var(--text-muted, #6B7280);
+}
+
+/* Estilos para o estado selecionado (checked) */
+.respostas-container input[type="radio"]:checked + label {
+    background-color: #ffffff;
+    color: var(--text-color, #1f2933);
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.1);
+    border-color: var(--border-color, #e5e7eb);
+}
+
+/* Estilos para o foco, melhorando a acessibilidade */
+.respostas-container input[type="radio"]:focus-visible + label {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+/* [MELHORIA] Estilos para os ícones das respostas. */
+.respostas-container .fa-solid {
+    font-size: 1rem; /* Tamanho do ícone */
+    transition: color 0.2s ease;
+}
+
+/* [MELHORIA] Define cores específicas para cada ícone quando a opção está selecionada. */
+.respostas-container input[value="C"]:checked + label .fa-circle-check { color: #22c55e; }
+.respostas-container input[value="AP"]:checked + label .fa-circle-half-stroke { color: #f59e0b; }
+.respostas-container input[value="NC"]:checked + label .fa-circle-xmark { color: #ef4444; }
+.respostas-container input[value="NA"]:checked + label .fa-ban { color: #64748b; }
+
+/* [MELHORIA] Em telas muito pequenas, oculta o texto da sigla, exibindo apenas o ícone. */
+@media (max-width: 420px) {
+    .respostas-container .sigla-text {
+        display: none;
+    }
+}
+/* [NOVO] Reorganiza o formulário inicial para que o botão ocupe 2 colunas. */
+[data-welcome-form] > div {
+    grid-column: span 2 / span 2;
+}
+
+/* [NOVO] Aumenta a transparência do banner para destacar os campos do formulário. */
+.partners-banner {
+    opacity: 0.6;
+    transition: opacity 0.3s ease;
+}
+.partners-banner:hover {
+    opacity: 1;
+}
+
+@media (min-width: 768px) {
+    .grid-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+.form-actions {
+    display: flex;
+    justify-content: center;
+}
+
+/* [NOVO] Adiciona padding e um ícone de fundo aos campos de texto e select. */
+[data-welcome-form] input,
+[data-welcome-form] select {
+    padding-right: 2.5rem; /* Espaço para o ícone */
+    border-radius: 0.5rem; /* [NOVO] Bordas arredondadas para os campos. */
+    border: 1px solid var(--border-color, #e5e7eb); /* [NOVO] Borda sutil. */
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05); /* [NOVO] Sombra sutil. */
+    transition: all 0.2s ease; /* [NOVO] Transição para hover/focus. */
+    /* [NOVO] Adiciona um fundo cinza discreto e uniforme aos campos. */
+    background-color: #f8fafc;
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 1rem;
+}
+
+/* Ícone para campos de texto */
+[data-welcome-form] input {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%239ca3af'%3E%3Cpath fill-rule='evenodd' d='M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z' clip-rule='evenodd' /%3E%3C/svg%3E");
+}
+
+/* [NOVO] Estilo para o hover/focus dos campos de input/select */
+[data-welcome-form] input:hover,
+[data-welcome-form] select:hover {
+    border-color: var(--accent-color, #2563eb);
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent-color, #2563eb) 20%, transparent);
+}
+
+/* Ícone de seta para o campo de select */
+[data-welcome-form] select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%239ca3af'%3E%3Cpath fill-rule='evenodd' d='M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z' clip-rule='evenodd' /%3E%3C/svg%3E");
+}
+
+/* [NOVO] Estilos para o botão de iniciar auditoria. */
+.form-actions button[type="submit"] {
+    /* [MELHORIA] Aumenta o padding vertical para um toque mais fácil em dispositivos móveis. */
+    padding: 1rem 1.5rem;
+    /* [MELHORIA] Aumenta o tamanho da fonte e o peso para maior destaque. */
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase; /* [MELHORIA] Deixa o texto em maiúsculas para chamar mais atenção. */
+    letter-spacing: 0.05em; /* [MELHORIA] Adiciona um leve espaçamento entre as letras. */
+    background: var(--accent-color, #2563eb);
+    color: #fff;
+    border: none;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.1s ease; /* Mantém a transição suave. */
+    box-shadow: 0 6px 18px color-mix(in srgb, var(--accent-color) 25%, transparent); /* [MELHORIA] Sombra mais pronunciada para dar profundidade. */
+    width: 100%; /* Ocupa a largura total do container do formulário */
+}
+
+/* [NOVO] Estiliza o texto do placeholder para ser mais sutil. */
+::placeholder {
+    color: #9ca3af;
+    font-style: italic;
+    opacity: 1; /* Garante que a cor seja aplicada corretamente */
+}
+
+/* [NOVO] Estilos para o layout principal do formulário */
+.main-form-layout {
+    display: grid;
+    gap: 1.5rem 1rem; /* Vertical e horizontal gap */
+    max-width: 600px; /* Aumenta a largura máxima para acomodar labels à esquerda */
+    margin-inline: auto; /* Centraliza o formulário */
+    grid-template-columns: 1fr; /* Padrão mobile: empilhado */
+}
+
+.main-form-layout .form-field-group {
+    display: flex;
+    flex-direction: column; /* Padrão mobile: label acima do input */
+    gap: 0.5rem;
+}
+
+.main-form-layout label {
+    font-size: 0.9rem; /* Tamanho da fonte ligeiramente menor */
+    font-weight: 700; /* [AUMENTADO] Aumenta o peso da fonte para dar mais destaque. */
+    color: #334155; /* [AJUSTADO] Cor mais escura para maior contraste. */
+    padding-right: 1rem; /* Espaçamento entre label e input */
+    text-align: left; /* Alinhamento padrão para mobile */
+}
+
+.main-form-layout input,
+.main-form-layout select {
+    flex-grow: 1; /* Input ocupa o espaço restante */
+}
+
+/* [NOVO] Estilos para o botão de iniciar auditoria. */
+.form-actions {
+    grid-column: 1 / -1; /* Ocupa toda a largura no grid */
+    margin-top: 2rem; /* [MELHORIA] Aumenta o espaçamento acima do botão para melhor separação visual. */
+}
+
+.form-actions button[type="submit"] {
+    /* Mantém estilos existentes, mas garante que ocupe a largura total do container */
+    width: 100%;
+    max-width: 300px; /* Limita a largura do botão para não esticar demais */
+    margin-inline: auto; /* Centraliza o botão */
+}
+
+/* Desktop: Labels à esquerda dos inputs */
+@media (min-width: 768px) {
+    .main-form-layout {
+        grid-template-columns: auto 1fr; /* Label à esquerda, input à direita */
+    }
+    .main-form-layout .form-field-group {
+        flex-direction: row; /* Label e input na mesma linha */
+        align-items: center; /* Alinhamento vertical */
+    }
+    .main-form-layout label {
+        text-align: right; /* Alinha o texto da label à direita */
+        min-width: 120px; /* Largura mínima para labels para alinhamento */
+    }
+    .form-actions button[type="submit"] {
+        max-width: 300px; /* Mantém a largura limitada para o botão */
+    }
+}
+
+    .sensos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard > .destaque {
+        grid-column: span 2;
+    }
+}
+
+/* [NOVO] Efeitos de hover e focus para campos e botão. */
+[data-welcome-form] input:focus,
+[data-welcome-form] select:focus {
+    border-color: var(--accent-color, #2563eb);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-color, #2563eb) 20%, transparent);
+}
+.form-actions button[type="submit"]:hover {
+    background: var(--accent-dark, #1d4ed8);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* [RE-ADICIONADO] Efeitos de focus para campos e botão. */
+[data-welcome-form] input:focus,
+[data-welcome-form] select:focus {
+    border-color: var(--accent-color, #2563eb);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-color, #2563eb) 20%, transparent);
+}
+
+/* [NOVO] Estilização aprimorada para o botão de alternar tema */
+.btn-theme-toggle {
+    background-color: var(--surface, #f3f4f6);
+    color: var(--text-muted, #6b7280);
+    border-color: var(--border-color, #e5e7eb);
+    border-radius: 999px; /* Formato de pílula */
+    font-size: 0.875rem;
+    font-weight: 600;
+    padding: 0.5rem 0.875rem 0.5rem 2.25rem; /* Espaço para o ícone à esquerda */
+    position: relative;
+    overflow: hidden; /* Garante que o ícone não vaze */
+}
+
+.btn-theme-toggle::before {
+    content: '🌙'; /* Ícone de lua para o tema claro */
+    position: absolute;
+    left: 0.875rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1rem;
+    transition: transform 0.3s ease;
+}
+
+/* Quando o tema for escuro, o botão mostrará um ícone de sol */
+html[data-theme="dark"] .btn-theme-toggle::before {
+    content: '☀️';
+}

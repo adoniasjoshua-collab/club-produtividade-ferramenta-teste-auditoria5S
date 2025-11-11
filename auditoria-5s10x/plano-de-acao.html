@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Plano de Ação - Auditoria 5S</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/print-action-plan.css">
+</head>
+<body class="report-body">
+    <div class="container">
+        <header class="report-header">
+            <h1>Plano de Ação – Auditoria 5S</h1>
+            <div class="meta-info">
+                <p><strong>Área Auditada:</strong> <span id="metaArea"></span></p>
+                <p><strong>Auditor:</strong> <span id="metaAuditor"></span></p>
+                <p><strong>Data:</strong> <span id="metaDate"></span></p>
+            </div>
+        </header>
+
+        <main id="plano-container">
+            <!-- O conteúdo será gerado dinamicamente aqui -->
+        </main>
+
+        <footer class="report-footer">
+            <div class="signatures">
+                <div class="signature-box">
+                    <p>_________________________</p>
+                    <p>Assinatura do Auditor</p>
+                </div>
+                <div class="signature-box">
+                    <p>_________________________</p>
+                    <p>Assinatura do Responsável pela Área</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <div class="actions no-print">
+        <button onclick="window.print()" class="btn">Imprimir / Salvar PDF</button>
+        <button onclick="window.location.href='resultado.html'" class="btn">Voltar ao Relatório</button>
+    </div>
+
+    <script src="assets/js/constants.js" type="module"></script>
+    <script src="assets/js/action-plan-report.js" type="module"></script>
+</body>
+</html>

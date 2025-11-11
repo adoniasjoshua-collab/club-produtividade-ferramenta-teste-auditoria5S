@@ -1,0 +1,40 @@
+﻿[
+    {
+        "senso": "Utilização",
+        "nome": "Seiri",
+        "descricao": "Eliminar o que é desnecessário no ambiente",
+        "itens": [
+            {
+                "id": "SEIRI-01",
+                "pergunta": "Há itens obsoletos ocupando espaço?",
+                "dica": "Verifique estoques, gavetas e arquivos.",
+                "peso": 2
+            },
+            {
+                "id": "SEIRI-02",
+                "pergunta": "Materiais essenciais estão identificados?",
+                "dica": "Use etiquetas ou QR Codes.",
+                "peso": 1
+            }
+        ]
+    },
+    {
+        "senso": "Ordenação",
+        "nome": "Seiton",
+        "descricao": "Organizar para facilitar o uso",
+        "itens": [
+            {
+                "id": "SEITON-01",
+                "pergunta": "Existe mapa visual do layout?",
+                "dica": "Verifique painéis e sinalizações.",
+                "peso": 2
+            },
+            {
+                "id": "SEITON-02",
+                "pergunta": "Ferramentas possuem local definido?",
+                "dica": "Observe bandejas e sombras visuais.",
+                "peso": 1
+            }
+        ]
+    }
+]

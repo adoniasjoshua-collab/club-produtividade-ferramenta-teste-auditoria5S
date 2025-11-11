@@ -1,0 +1,70 @@
+/* ============================================
+== TEMA: MODO ESCURO (DARK MODE)
+=============================================== */
+
+/* [NOVO] Adiciona um tema escuro completo para a aplicação. */
+html[data-theme="dark"] {
+    --accent-color: #3b82f6; /* Azul um pouco mais brilhante */
+    --accent-dark: #2563eb;
+    --bg-soft: #111827; /* Fundo principal (cinza bem escuro) */
+    --surface: #1f2937; /* Fundo dos cards e containers */
+    --border-color: #374151; /* Cor das bordas */
+    --text-color: #f9fafb; /* Cor do texto principal (quase branco) */
+    --text-muted: #9ca3af; /* Cor do texto secundário (cinza claro) */
+
+    /* [CORREÇÃO] Define a cor de fundo para os cards, que estava faltando. */
+    --card-bg: var(--surface);
+
+    /* Cores dos níveis de score */
+    --critico: #ef4444;
+    --regular: #f97316;
+    --bom: #eab308;
+    --excelente: #22c55e;
+}
+
+/* Ajustes específicos para o modo escuro */
+html[data-theme="dark"] body {
+    background: var(--bg-soft);
+    color: var(--text-color);
+}
+
+html[data-theme="dark"] .container {
+    background: var(--surface);
+    border: 1px solid var(--border-color);
+}
+
+html[data-theme="dark"] .btn-secondary {
+    background: #374151;
+    color: #f9fafb;
+    border-color: #4b5563;
+}
+
+html[data-theme="dark"] .btn-secondary:hover {
+    background: #4b5563;
+}
+
+html[data-theme="dark"] .respostas-container input[type="radio"]:checked + label {
+    background-color: #4b5563;
+    color: #f9fafb;
+    border-color: #6b7280;
+}
+
+html[data-theme="dark"] .partners-banner img {
+    filter: invert(1) grayscale(1) brightness(1.5);
+}
+
+/* [CORREÇÃO] Garante que a seção "Sobre o 5S" seja legível no tema escuro. */
+html[data-theme="dark"] .section-5s {
+    background: var(--surface); /* [CORREÇÃO] Aplica o fundo escuro à seção. */
+    border-top-color: var(--border-color);
+}
+
+/* Garante que o texto secundário também seja claro. */
+html[data-theme="dark"] .section-5s-header .lead {
+    color: var(--text-muted);
+}
+
+/* [NOVO] Garante que os labels do formulário inicial se destaquem no tema escuro. */
+html[data-theme="dark"] .main-form-layout label {
+    color: #e2e8f0; /* Cor clara para alto contraste no fundo escuro. */
+}

@@ -1,0 +1,15 @@
+﻿[
+  { "id": "mineracao", "nome": "Mineração" },
+  { "id": "construcao", "nome": "Construção Civil" },
+  { "id": "montagem", "nome": "Montagem Mecânica" },
+  { "id": "comercio", "nome": "Comércio e Varejo" },
+  { "id": "hospital", "nome": "Hospitalar e Saúde" },
+  { "id": "oficina", "nome": "Oficina e Manutenção" },
+  { "id": "igrejas", "nome": "Igrejas Evangélicas (Assembleia de Deus)" },
+  { "id": "educacao", "nome": "Educação e Ensino" },
+  { "id": "escritorio", "nome": "Escritório e Administrativo" },
+  { "id": "agro", "nome": "Agro e Pecuária" },
+  { "id": "energia", "nome": "Energia e Elétrica" },
+  { "id": "alimentacao", "nome": "Alimentação e Cozinha Industrial" },
+  { "id": "residencia", "nome": "Residencial" }
+]

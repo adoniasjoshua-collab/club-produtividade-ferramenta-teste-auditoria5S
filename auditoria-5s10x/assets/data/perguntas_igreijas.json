@@ -1,0 +1,102 @@
+[
+  {
+    "senso": "Utilizacao",
+    "texto": "Materiais, objetos ou equipamentos sem uso (bíblias antigas, folhetos, cabos) foram removidos das salas e do templo?",
+    "exemplo": "Verifique depósitos, armários e cantos para identificar e descartar itens que não são mais úteis."
+  },
+  {
+    "senso": "Utilizacao",
+    "texto": "Os instrumentos musicais que não estão em uso regular ocupam espaço no púlpito ou em áreas de circulação?",
+    "exemplo": "Mova instrumentos reservas ou de pouco uso para um local de armazenamento definido, liberando o espaço."
+  },
+  {
+    "senso": "Utilizacao",
+    "texto": "Existem cadeiras ou bancos empilhados ou mal posicionados em locais que atrapalham a passagem ou a estética?",
+    "exemplo": "Guarde cadeiras extras em local apropriado e alinhe as que estão em uso, removendo as danificadas."
+  },
+  {
+    "senso": "Utilizacao",
+    "texto": "Itens pessoais ou de departamentos (casacos, bolsas, caixas) são deixados no templo após os cultos ou eventos?",
+    "exemplo": "Incentive a equipe e os membros a levarem seus pertences ou usarem locais designados para guardá-los."
+  },
+  {
+    "senso": "Organizacao",
+    "texto": "Os instrumentos, microfones e cabos possuem um local identificado e retornam para ele após o uso?",
+    "exemplo": "Use etiquetas, caixas ou painéis com sombras para cada item no púlpito e na área de som."
+  },
+  {
+    "senso": "Organizacao",
+    "texto": "As cadeiras no templo e nas salas estão alinhadas e organizadas para facilitar a circulação e a limpeza?",
+    "exemplo": "Verifique o alinhamento das fileiras e a organização dos espaços, seguindo um padrão visual."
+  },
+  {
+    "senso": "Organizacao",
+    "texto": "Os materiais da Escola Bíblica (revistas, apostilas, recursos visuais) estão guardados em locais de fácil acesso?",
+    "exemplo": "Organize os materiais por classe ou faixa etária em armários ou prateleiras etiquetadas."
+  },
+  {
+    "senso": "Organizacao",
+    "texto": "As saídas de emergência e os corredores de passagem estão completamente desobstruídos?",
+    "exemplo": "Garanta que não haja cadeiras, instrumentos ou objetos bloqueando as rotas de fuga."
+  },
+  {
+    "senso": "Limpeza",
+    "texto": "O piso do templo, púlpito e salas de apoio é varrido e limpo regularmente, removendo poeira e sujeiras?",
+    "exemplo": "Verifique os cantos, debaixo das cadeiras e áreas de maior circulação para garantir a limpeza."
+  },
+  {
+    "senso": "Limpeza",
+    "texto": "Os banheiros estão higienizados, com reposição de papel, sabão e lixeiras esvaziadas?",
+    "exemplo": "Confira os sanitários antes e depois dos cultos para assegurar o asseio e a disponibilidade de insumos."
+  },
+  {
+    "senso": "Limpeza",
+    "texto": "Poeira de móveis, bancos, púlpito e equipamentos de som é removida com frequência?",
+    "exemplo": "Passe um pano úmido sobre as superfícies para evitar o acúmulo de pó, que afeta a aparência e os equipamentos."
+  },
+  {
+    "senso": "Limpeza",
+    "texto": "As lixeiras do templo e das áreas comuns são esvaziadas antes que transbordem?",
+    "exemplo": "Crie uma rotina para verificar e esvaziar as lixeiras, mantendo o ambiente limpo e sem odores."
+  },
+  {
+    "senso": "Padronizacao",
+    "texto": "A equipe de mídia segue um padrão para os slides (avisos, letras de música), mantendo a identidade visual?",
+    "exemplo": "Verifique se fontes, cores e layouts dos slides são consistentes em todos os cultos e eventos."
+  },
+  {
+    "senso": "Padronizacao",
+    "texto": "Os uniformes dos ministérios (obreiros, louvor, recepção) são usados de forma padronizada e estão em bom estado?",
+    "exemplo": "Observe se a vestimenta definida para cada grupo está sendo seguida conforme o combinado."
+  },
+  {
+    "senso": "Padronizacao",
+    "texto": "Existe uma rotina de limpeza documentada (checklist) que define o que, como e quando limpar cada área?",
+    "exemplo": "Confira se há um guia simples para a equipe de limpeza, garantindo que nenhuma tarefa seja esquecida."
+  },
+  {
+    "senso": "Padronizacao",
+    "texto": "A forma de organizar os instrumentos e equipamentos no púlpito segue sempre o mesmo layout?",
+    "exemplo": "O layout padrão agiliza a passagem de som e a organização antes e depois dos cultos."
+  },
+  {
+    "senso": "Disciplina",
+    "texto": "As equipes e ministérios cumprem os horários de chegada e início das suas atividades e dos cultos?",
+    "exemplo": "O cumprimento dos horários demonstra respeito e organização, impactando todo o andamento do culto."
+  },
+  {
+    "senso": "Disciplina",
+    "texto": "A reverência (silêncio, ordem) é mantida durante os momentos de oração e pregação?",
+    "exemplo": "Observe se conversas paralelas ou movimentações desnecessárias são evitadas para manter o foco no culto."
+  },
+  {
+    "senso": "Disciplina",
+    "texto": "Os responsáveis pela organização e limpeza executam suas tarefas sem a necessidade de lembretes constantes?",
+    "exemplo": "A autodisciplina em manter a ordem e a limpeza é fundamental para a sustentação do 5S."
+  },
+  {
+    "senso": "Disciplina",
+    "texto": "Após o uso, os membros da equipe guardam os itens (instrumentos, microfones, materiais) em seus devidos lugares?",
+    "exemplo": "Verifique se a prática de 'usou, guardou' é um hábito consolidado entre todos os envolvidos."
+  }
+]

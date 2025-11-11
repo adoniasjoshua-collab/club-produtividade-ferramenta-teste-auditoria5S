@@ -1,0 +1,27 @@
+/* Vale do Rio Doce Theme */
+[data-theme="vale"] {
+    --accent-color: #0052A5; /* Deep blue */
+    --accent-dark: #003366;
+    --bg-soft: #EFF6FF; /* Fundo azul muito claro para reforçar a identidade do tema */
+    --text-color: #333333; /* Dark text for contrast */
+    --card-bg: #E5F5F9; /* Soft blue-green for card backgrounds */
+    --card-shadow: rgba(0, 0, 0, 0.1);
+    --border-color: #D1E1E9; /* Soft border */
+
+    /* Maturity Level Colors */
+    --critico: #C62828; /* Intense red for critical */
+    --regular: #FBC02D; /* Bright yellow */
+    --bom: #388E3C; /* Strong green */
+    --excelente: #0052A5; /* Vibrant blue for excellent */
+
+    /* Component-specific colors */
+    --btn-ghost-color: var(--accent-color);
+    --btn-ghost-border: rgba(0, 82, 165, 0.5);
+    --senso-concluida-bg: #E3F2FD; /* Light blue for completed */
+    --senso-concluida-border: var(--accent-color);
+    --senso-concluida-color: var(--accent-dark);
+    --tag-ganho-bg: rgba(56, 142, 60, 0.2);
+    --tag-ganho-color: #2E7D32;
+    --tag-perda-bg: rgba(211, 47, 47, 0.2);
+    --tag-perda-color: #C62828;
+}

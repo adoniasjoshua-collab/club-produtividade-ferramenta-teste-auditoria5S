@@ -1,0 +1,102 @@
+[
+  {
+    "senso": "Utilizacao",
+    "texto": "Eletrodomésticos, eletrônicos e objetos sem uso (revistas, roupas, brinquedos) foram removidos dos cômodos?",
+    "exemplo": "Verifique armários, gavetas e depósitos para identificar itens que podem ser doados, vendidos ou descartados."
+  },
+  {
+    "senso": "Utilizacao",
+    "texto": "Alimentos, temperos ou medicamentos vencidos ainda ocupam espaço na despensa, geladeira ou armários?",
+    "exemplo": "Faça uma verificação periódica das validades para descartar o que não pode mais ser consumido e liberar espaço."
+  },
+  {
+    "senso": "Utilizacao",
+    "texto": "Existem móveis ou objetos de decoração danificados ou que não combinam mais com o ambiente ocupando espaço?",
+    "exemplo": "Avalie a necessidade de manter itens que estão apenas acumulando poeira e considere consertar, renovar ou descartar."
+  },
+  {
+    "senso": "Utilizacao",
+    "texto": "Cabos, carregadores, manuais e embalagens de produtos antigos estão guardados sem necessidade?",
+    "exemplo": "Descarte cabos de aparelhos que você não possui mais e digitalize manuais importantes para reduzir o acúmulo de papel."
+  },
+  {
+    "senso": "Organizacao",
+    "texto": "Cada objeto (chaves, controles, documentos) tem um lugar fixo e de fácil acesso para todos os moradores?",
+    "exemplo": "Use caixas, ganchos ou bandejas em locais estratégicos (como na entrada de casa) para agrupar itens de uso diário."
+  },
+  {
+    "senso": "Organizacao",
+    "texto": "As roupas e sapatos estão organizados no guarda-roupa por tipo ou frequência de uso para facilitar a escolha?",
+    "exemplo": "Separe as peças por categorias (camisetas, calças) e utilize organizadores em gavetas para meias e roupas íntimas."
+  },
+  {
+    "senso": "Organizacao",
+    "texto": "Os alimentos na despensa e na geladeira estão agrupados e identificados para evitar compras duplicadas?",
+    "exemplo": "Use potes transparentes ou etiquetas para identificar os alimentos e agrupe-os por categoria (grãos, enlatados, etc.)."
+  },
+  {
+    "senso": "Organizacao",
+    "texto": "Os corredores e áreas de passagem estão livres de objetos como sapatos, mochilas ou brinquedos?",
+    "exemplo": "Crie o hábito de guardar os itens em seus devidos lugares assim que chegar em casa para manter a circulação livre."
+  },
+  {
+    "senso": "Limpeza",
+    "texto": "O piso dos cômodos é limpo com frequência, removendo poeira, cabelos e outras sujeiras?",
+    "exemplo": "Verifique os cantos, rodapés e áreas embaixo dos móveis, que são locais comuns de acúmulo de sujeira."
+  },
+  {
+    "senso": "Limpeza",
+    "texto": "A cozinha (pia, fogão, bancadas) é limpa após o uso, evitando acúmulo de louça e gordura?",
+    "exemplo": "Lavar a louça logo após as refeições e limpar o fogão previne odores e a proliferação de insetos."
+  },
+  {
+    "senso": "Limpeza",
+    "texto": "Os banheiros são higienizados regularmente, incluindo vaso sanitário, pia, ralo e espelho?",
+    "exemplo": "Mantenha os banheiros limpos e abastecidos com papel higiênico e sabonete para o conforto de todos."
+  },
+  {
+    "senso": "Limpeza",
+    "texto": "O lixo da cozinha e dos banheiros é retirado antes de ficar cheio ou gerar mau cheiro?",
+    "exemplo": "Defina uma rotina para a retirada do lixo, especialmente o orgânico, para manter o ambiente agradável."
+  },
+  {
+    "senso": "Padronizacao",
+    "texto": "Existe um dia da semana ou uma rotina definida para a limpeza mais pesada da casa?",
+    "exemplo": "Crie um cronograma de limpeza (semanal ou quinzenal) para garantir que todas as áreas recebam atenção."
+  },
+  {
+    "senso": "Padronizacao",
+    "texto": "As tarefas domésticas (lavar louça, arrumar a cama, retirar o lixo) são distribuídas de forma clara entre os moradores?",
+    "exemplo": "Um quadro de tarefas ou um combinado verbal ajuda a garantir que todos contribuam para a organização e limpeza."
+  },
+  {
+    "senso": "Padronizacao",
+    "texto": "Os produtos de limpeza são guardados sempre no mesmo local, de preferência em uma área específica e segura?",
+    "exemplo": "Manter os produtos de limpeza juntos e organizados facilita na hora de usar e evita acidentes."
+  },
+  {
+    "senso": "Padronizacao",
+    "texto": "As contas e documentos importantes são arquivados seguindo um padrão (pastas, caixas) para fácil localização?",
+    "exemplo": "Separe as contas por mês ou categoria (água, luz, internet) para manter o controle financeiro e evitar perdas."
+  },
+  {
+    "senso": "Disciplina",
+    "texto": "Os moradores têm o hábito de guardar um item (livro, roupa, ferramenta) em seu lugar logo após o uso?",
+    "exemplo": "A prática de 'usou, guardou' é a base para manter a organização da casa no dia a dia sem esforço."
+  },
+  {
+    "senso": "Disciplina",
+    "texto": "As camas são arrumadas diariamente para manter a sensação de ordem e limpeza no quarto?",
+    "exemplo": "Arrumar a cama pela manhã é uma pequena tarefa que causa um grande impacto visual na organização do cômodo."
+  },
+  {
+    "senso": "Disciplina",
+    "texto": "As superfícies (mesas, bancadas, aparadores) são mantidas livres de objetos que não pertencem àquele local?",
+    "exemplo": "Evite o acúmulo de correspondências, chaves e outros itens em superfícies planas, direcionando-os para seus lugares."
+  },
+  {
+    "senso": "Disciplina",
+    "texto": "Todos os moradores seguem os combinados sobre a organização e limpeza das áreas comuns da casa?",
+    "exemplo": "A disciplina coletiva é fundamental para que o sistema 5S funcione e o ambiente se mantenha agradável para todos."
+  }
+]

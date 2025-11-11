@@ -1,0 +1,6 @@
+﻿[
+    { "min": 0, "max": 40, "mensagem": "Atenção! Priorize ações corretivas imediatas." },
+    { "min": 41, "max": 70, "mensagem": "Há evolução, mas ainda existem lacunas importantes." },
+    { "min": 71, "max": 90, "mensagem": "Bom desempenho, mantenha as rotinas diárias." },
+    { "min": 91, "max": 100, "mensagem": "Exemplo em 5S! Compartilhe boas práticas." }
+]

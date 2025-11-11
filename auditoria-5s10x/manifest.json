@@ -1,0 +1,9 @@
+﻿{
+    "name": "Auditoria 5S 10X",
+    "short_name": "5S 10X",
+    "start_url": "/auditoria-5s10x/index.html",
+    "display": "standalone",
+    "background_color": "#0d6efd",
+    "theme_color": "#0d6efd",
+    "icons": []
+}

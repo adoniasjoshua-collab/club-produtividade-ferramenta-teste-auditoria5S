@@ -1,0 +1,29 @@
+/* assets/css/theme-smartlean.css */
+
+/* Define as variáveis de cor para o tema "Smart Lean" */
+[data-theme="smartlean"] { /* [MODIFICADO] Cores com maior contraste para destacar o tema */
+    --accent-color: #D62828; /* Vermelho forte para destaque (cor principal) */
+    --accent-dark: #AC2020;
+    --bg-soft: #F7F7F7; /* Fundo muito claro para máximo contraste */
+    --text-color: #030712; /* Texto quase preto para legibilidade */
+    --card-bg: #FFFFFF;
+    --card-shadow: rgba(0, 0, 0, 0.07);
+    --border-color: #E5E5E5; /* Borda sutil */
+
+    /* Cores de Nível de Maturidade */
+    --critico: #E63946;
+    --regular: #FCA311;
+    --bom: #2A9D8F;
+    --excelente: #1A759F;
+
+    /* Cores específicas de componentes */
+    --btn-ghost-color: var(--accent-color);
+    --btn-ghost-border: rgba(214, 40, 40, 0.4);
+    --senso-concluida-bg: #e8f5e9; /* Fundo verde claro para sucesso */
+    --senso-concluida-border: var(--accent-color);
+    --senso-concluida-color: var(--accent-dark);
+    --tag-ganho-bg: rgba(42, 157, 143, 0.15);
+    --tag-ganho-color: #155724;
+    --tag-perda-bg: rgba(230, 57, 70, 0.1);
+    --tag-perda-color: #721c24;
+}

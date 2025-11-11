@@ -1,0 +1,102 @@
+[
+  {
+    "senso": "Utilizacao",
+    "texto": "Os equipamentos de montagem que ficam parados sem uso ocupam areas criticas?",
+    "exemplo": "Defina etiquetas de disponibilidade e mova os equipamentos de montagem para fora do caminho."
+  },
+  {
+    "senso": "Utilizacao",
+    "texto": "Os componentes mecanicos sem demanda continuam na frente de trabalho e impedem o fluxo?",
+    "exemplo": "Organize os componentes mecanicos dentro da estocagem planejada e libere os corredores."
+  },
+  {
+    "senso": "Utilizacao",
+    "texto": "Itens pecas sobressalentes nao utilizados estao empilhados em locais de passagem?",
+    "exemplo": "Retire pecas sobressalentes e direcione para locais identificados com indicacoes visuais."
+  },
+  {
+    "senso": "Utilizacao",
+    "texto": "Os linhas e estacoes sao movidos para fora da area produtiva quando nao sao necessarios?",
+    "exemplo": "Use etiquetas e checklist para identificar quando um linhas e estacoes deve ser retirado."
+  },
+  {
+    "senso": "Organizacao",
+    "texto": "Sinalizacao de fluxo da linha e armazenagem esta atualizada e visivel?",
+    "exemplo": "Confirme placas e faixas que destacam cada fluxo da linha."
+  },
+  {
+    "senso": "Organizacao",
+    "texto": "Ferramentas e kits de medicao tem local fixo e retornam apos o uso?",
+    "exemplo": "Use quadros com sombras e etiquetas para garantir que cada kits de medicao volte ao posto."
+  },
+  {
+    "senso": "Organizacao",
+    "texto": "Rotas de caminhos dos carros sao respeitadas para evitar cruzamentos de transportadores e esteiras?",
+    "exemplo": "Pinte os caminhos e mantenha as transportadores e esteiras dentro das faixas definidas."
+  },
+  {
+    "senso": "Organizacao",
+    "texto": "Documentos e registros de montagem estao organizados para consulta rapida?",
+    "exemplo": "Mantenha pastas, tablets ou telas com os mesmos codigos de registros de montagem."
+  },
+  {
+    "senso": "Limpeza",
+    "texto": "Areas por onde circulam pessoas e transportadores e esteiras sao limpas ao final do turno?",
+    "exemplo": "Varra e retire poeira dos transportadores e esteiras e mantenha o piso seco."
+  },
+  {
+    "senso": "Limpeza",
+    "texto": "restos de solda e detritos sao removidos antes de secar?",
+    "exemplo": "Remova restos de solda e use sacos apropriados para descarte."
+  },
+  {
+    "senso": "Limpeza",
+    "texto": "Superficies de paineis e bancadas e equipamentos recebem higienizacao regular?",
+    "exemplo": "Passe pano com produtos adequados e limpe tambem os paineis e bancadas."
+  },
+  {
+    "senso": "Limpeza",
+    "texto": "Equipamentos de protecao e uniformes sao mantidos limpos e prontos?",
+    "exemplo": "Lave e organize os EPIs para que estejam disponiveis na proxima rotina."
+  },
+  {
+    "senso": "Padronizacao",
+    "texto": "Os padroes visuais para sinalizacao 5S sao seguidos em todas as areas?",
+    "exemplo": "Defina cores, fontes e sinalizacao unica para cada sinalizacao 5S."
+  },
+  {
+    "senso": "Padronizacao",
+    "texto": "Checklists de inspecoes de qualidade usam o mesmo modelo?",
+    "exemplo": "Adote um template e cole-o onde a inspecoes de qualidade e feita."
+  },
+  {
+    "senso": "Padronizacao",
+    "texto": "Etiquetas e cores para montagens padronizadas estao uniformes?",
+    "exemplo": "Garanta que cada montagens padronizadas usa o mesmo padrao para facilitar a leitura."
+  },
+  {
+    "senso": "Padronizacao",
+    "texto": "Os procedimentos escritos sao disponibilizados e iguais para todo o time?",
+    "exemplo": "Cole os procedimentos de montagem em locais fixos e use o mesmo conteudo em cada lugar."
+  },
+  {
+    "senso": "Disciplina",
+    "texto": "Os colaboradores seguem os horarios definidos para checkpoints de qualidade?",
+    "exemplo": "Registre o cumprimento do checkpoints de qualidade no quadro de turno diario."
+  },
+  {
+    "senso": "Disciplina",
+    "texto": "As rotas e sinalizacoes sao respeitadas mesmo em momentos de pressa?",
+    "exemplo": "Converse com a equipe e relembre as rotas ao iniciar cada rotina."
+  },
+  {
+    "senso": "Disciplina",
+    "texto": "Ocorrencias sao registradas e comunicadas no mesmo canal de comunicacao com o supervisor?",
+    "exemplo": "Use o quadro, app ou planilha padrao de comunicacao com o supervisor para anotar qualquer excecao."
+  },
+  {
+    "senso": "Disciplina",
+    "texto": "Revisoes e treinamentos sao realizados antes de trocar de turno?",
+    "exemplo": "Confirme assinaturas e aproveitamento dos treinamentos de padronizacao antes de liberar a proxima equipe."
+  }
+]

@@ -1,0 +1,77 @@
+/* [OTIMIZADO] Regras de impressão para um layout de PDF/papel profissional e compacto. */
+
+@page {
+    /* Margens mais justas para aproveitar o espaço da página A4. */
+    size: A4;
+    margin: 10mm 10mm 12mm 10mm;
+}
+
+@media print {
+    /* Garante que as cores de fundo e texto sejam impressas corretamente. */
+    html {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    /* Oculta elementos de UI interativos e rodapé. */
+    .top-bar,
+    .rodape,
+    .nav-actions,
+    button,
+    .btn,
+    [data-export-report],
+    [data-print] {
+        display: none !important;
+    }
+
+    /* Oculta o feedback estático da tela para dar lugar ao resumo dinâmico. */
+    #overallCard p:last-child {
+        display: none !important;
+    }
+
+    /* Força o fundo branco e remove restrições de largura para usar a página inteira. */
+    html,
+    body,
+    .resultado-body,
+    .container,
+    .dashboard,
+    [data-report-root] {
+        font-size: 11pt;
+        color: #000;
+        background: #fff !important;
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+        display: block !important;
+    }
+
+    /* Estilos para o resumo executivo (apenas impressão). */
+    .print-only { display: block !important; }
+    #print-exec-summary {
+        margin: 0 0 6mm 0 !important;
+        padding-bottom: 4mm !important;
+        border-bottom: 1px solid #ccc;
+        page-break-inside: avoid;
+    }
+    #print-exec-summary h2 { font-size: 14pt; margin: 0 0 3mm 0; }
+    #print-exec-summary ul { margin: 4mm 0 0 0; padding-left: 5mm; }
+
+    /* Compacta o layout e evita quebras de página dentro dos cards. */
+    .card,
+    .score-card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+        margin-bottom: 5mm !important;
+    }
+
+    canvas { image-rendering: optimizeQuality; }
+}
+
+/* Garante que o resumo de impressão nunca apareça na tela. */
+@media screen {
+    .print-only { display: none !important; }
+}

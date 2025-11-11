@@ -1,0 +1,115 @@
+/* assets/css/theme-clockify.css */
+
+/* Paleta de cores base inspirada no Clockify */
+:root {
+  --clockify-primary:        #03A9F4; /* Clockify Blue */
+  --clockify-primary-600:    #0288D1;
+  --clockify-primary-700:    #0277BD;
+  --clockify-primary-050:    #E1F5FE;
+  --clockify-primary-100:    #B3E5FC;
+
+  --clockify-accent:         #00BCD4;
+  --clockify-accent-600:     #00ACC1;
+  --clockify-accent-700:     #0097A7;
+
+  --neutral-900:             #0F172A;
+  --neutral-800:             #1F2937;
+  --neutral-700:             #374151;
+  --neutral-600:             #4B5563;
+  --neutral-500:             #6B7280;
+  --neutral-400:             #9CA3AF;
+  --neutral-300:             #D1D5DB;
+  --neutral-200:             #E5E7EB;
+  --neutral-100:             #F3F4F6;
+  --neutral-050:             #F8FAFC;
+
+  --feedback-success:        #22C55E;
+  --feedback-warning:        #F59E0B;
+  --feedback-danger:         #EF4444;
+}
+
+/* Mapeamento dos tokens da aplicação para a paleta Clockify (Modo Claro) */
+:root {
+  --accent-color:           var(--clockify-primary);
+  --accent-dark:            var(--clockify-primary-700);
+  --accent-contrast:        #FFFFFF;
+
+  --text-color:             var(--neutral-900);
+  --text-secondary:         var(--neutral-700);
+  --text-muted:             var(--neutral-600);
+
+  --bg-soft:                var(--neutral-050);
+  --card-bg:                #FFFFFF;
+  --card-shadow:            rgba(15, 23, 42, 0.08);
+
+  --border-color:           var(--neutral-200);
+  --ring:                   var(--clockify-primary-600);
+
+  /* Mapeamento dos níveis de maturidade */
+  --critico:                var(--feedback-danger);
+  --regular:                var(--feedback-warning);
+  --bom:                    var(--clockify-accent); /* Usando o accent para "Bom" */
+  --excelente:              var(--feedback-success);
+
+  /* Componentes */
+  --btn-ghost-color:        var(--accent-color);
+  --btn-ghost-border:       color-mix(in srgb, var(--accent-color) 30%, transparent);
+  --senso-concluida-bg:     var(--clockify-primary-050);
+  --senso-concluida-border: var(--clockify-primary-600);
+  --senso-concluida-color:  var(--clockify-primary-700);
+  --tag-ganho-bg:           color-mix(in srgb, var(--feedback-success) 15%, transparent);
+  --tag-ganho-color:        #15803d;
+  --tag-perda-bg:           color-mix(in srgb, var(--feedback-danger) 15%, transparent);
+  --tag-perda-color:        #b91c1c;
+}
+
+/* Modo Escuro */
+[data-theme="dark"] {
+  --accent-color:           var(--clockify-primary);
+  --accent-dark:            var(--clockify-primary-600);
+
+  --text-color:             #E5E7EB;
+  --text-secondary:         #CBD5E1;
+  --text-muted:             #94A3B8;
+
+  --bg-soft:                #0B1220;
+  --card-bg:                #111827;
+  --card-shadow:            rgba(0, 0, 0, 0.2);
+
+  --border-color:           #1F2937;
+  --ring:                   var(--clockify-primary);
+
+  /* Componentes Dark */
+  --btn-ghost-border:       color-mix(in srgb, var(--accent-color) 50%, transparent);
+  --senso-concluida-bg:     color-mix(in srgb, var(--clockify-primary-700) 15%, transparent);
+  --senso-concluida-border: var(--clockify-primary-600);
+  --senso-concluida-color:  var(--clockify-primary-100);
+}
+
+/* Bindings de componentes para garantir a aplicação do tema */
+body {
+  background-color: var(--bg-soft);
+  color: var(--text-color);
+}
+
+.card, .container, .senso {
+  background-color: var(--card-bg);
+  border-color: var(--border-color);
+  box-shadow: 0 10px 30px var(--card-shadow);
+}
+
+.senso.concluida {
+    background: var(--senso-concluida-bg);
+    border: 2px solid var(--senso-concluida-border);
+    color: var(--senso-concluida-color);
+}
+
+.btn.ghost {
+    color: var(--btn-ghost-color);
+    border-color: var(--btn-ghost-border);
+}
+
+:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+}

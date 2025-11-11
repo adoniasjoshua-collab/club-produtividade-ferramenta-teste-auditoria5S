@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Auditoria 5S 10X</title>
+        <link rel="icon" href="assets/img/clockfy-hero.jpg.png" /> 
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <link rel="stylesheet" href="assets/css/theme.css" />
+        <link rel="stylesheet" href="assets/css/theme-smartlean.css" />
+        <link rel="stylesheet" href="assets/css/theme-dark.css" />        
+    </head>
+    <body class="home-page">
+        <header>
+            <h1>Auditoria 5S 10X</h1>
+            <button type="button" class="btn btn-theme-toggle" data-toggle-theme>Alternar tema</button>
+        </header>
+        <main>
+            <section class="container hero" id="identificacao" aria-label="Introdução">
+                <h2 class="form-title">Identificação da Auditoria</h2>
+                <form class="main-form-layout" data-welcome-form>
+                    <div class="form-field-group">
+                        <label for="auditor-name">
+                        Auditor(a)
+                        </label>
+                        <input id="auditor-name" name="auditor" placeholder="Ex: João da Silva" required />
+                    </div>
+
+                    <div class="form-field-group">
+                        <label for="responsible-area">
+                        Responsável (Área)
+                        </label>
+                        <input id="responsible-area" name="cargo" placeholder="Ex: Maria Souza" required />
+                    </div>
+
+                    <div class="form-field-group">
+                        <label for="audited-sector">
+                        Setor Auditado
+                        </label>
+                        <select id="audited-sector" name="setor" data-sector-select required>
+                            <option value="" disabled selected>Selecione o tipo de setor</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field-group">
+                        <label for="audit-location">
+                        Local da Auditoria
+                        </label>
+                        <input id="audit-location" name="area" placeholder="Ex: Fábrica, Escritório, Loja" required />
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit">Iniciar auditoria</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Quick anchor link (optional, can be placed near the header) -->
+            <nav class="home-quick-nav">
+              <a href="#sobre-5s" class="btn-link">Entenda o 5S em 60 segundos ↓</a>
+            </nav>
+
+            <!-- 5S explainer section (presentation-only) -->
+            <section id="sobre-5s" aria-labelledby="sobre-5s-title" class="section-5s">
+              <div class="container-5s">
+                <header class="section-5s-header">
+                  <h2 id="sobre-5s-title">O que é 5S?</h2>
+                  <p class="lead">
+                    5S é um método prático para organizar o ambiente de trabalho, reduzir o desperdício e aumentar a produtividade com segurança e qualidade.
+                  </p>
+                </header>
+
+                <!-- AIDA microcopy (no logic) -->
+                <div class="aida-5s" role="list">
+                  <div class="aida-item" role="listitem">⚠️ A desordem no trabalho custa tempo, dinheiro e, acima de tudo, segurança.</div>
+                  <div class="aida-item" role="listitem">💡 O 5S estabelece rotinas visuais que reduzem o retrabalho e previnem incidentes.</div>
+                  <div class="aida-item" role="listitem">✨ Imagine equipes ágeis, estações de trabalho limpas e fluxos claros, todos os dias.</div>
+                  <div class="aida-item" role="listitem">🚀 Comece a transformação: faça uma auditoria 5S em menos de 5 minutos.</div>
+                </div>
+
+                <!-- 5S cards (brief) -->
+                <div class="grid-5s">
+                  <article class="card-5s">
+                    <h3>Seiri (Utilização) ♻️</h3>
+                    <p>Remova o que é desnecessário para liberar espaço e fluxo.</p>
+                  </article>
+                  <article class="card-5s">
+                    <h3>Seiton (Organização) 🗂️</h3>
+                    <p>Coloque tudo em seu devido lugar com identificação visual clara.</p>
+                  </article>
+                  <article class="card-5s">
+                    <h3>Seiso (Limpeza) 🧹</h3>
+                    <p>Limpe e inspecione rotineiramente; a limpeza expõe falhas cedo.</p>
+                  </article>
+                  <article class="card-5s">
+                    <h3>Seiketsu (Padronização) 📏</h3>
+                    <p>Crie padrões visuais que todos possam seguir.</p>
+                  </article>
+                  <article class="card-5s">
+                    <h3>Shitsuke (Disciplina) 🔁</h3>
+                    <p>Construa hábitos. Audite, treine e melhore continuamente.</p>
+                  </article>
+                </div>
+
+                <!-- Primary CTA (scroll only; no logic changes) -->
+                <div class="cta-5s">
+                  <button type="button" class="btn-cta" data-scroll-target="#identificacao">
+                    🚀 Iniciar Auditoria 5S Agora
+                  </button>
+                  <p class="microcopy">Não é necessário cadastro. Resultado visual e exportação para PDF.</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Floating Back-to-top button (presentation-only) -->
+            <button type="button" class="btn-to-top" aria-label="Voltar ao topo" hidden>↑ Topo</button>
+        </main>
+        <footer class="rodape container">
+            <div class="cta-footer" style="text-align: center; padding: 2rem 1rem; background: var(--card-bg, #fff); border-radius: 1rem; margin-top: 2rem; border: 1px solid var(--border-color, #e5e7eb);">
+                <p style="margin: 0 0 1rem; color: var(--text-secondary, #475569); font-size: 1.1rem; max-width: 65ch; margin-inline: auto;">
+                    Eleve sua carreira e seus resultados. Conheça o treinamento completo que une as metodologias mais poderosas do mercado.
+                </p>
+                <a href="https://adoniasjoshua-collab.github.io/produtividade10xeinfluenciabr/" class="btn-cta" target="_blank" rel="noopener noreferrer">
+                    🚀 Quero o Curso 2 em 1 Agora!
+                </a>
+            </div>
+            <div style="margin-top: 2rem;">
+                <p>&copy; 2025 Auditoria 5S 10X · Todos os direitos reservados.</p>
+            </div>
+        </footer>
+        <script type="module" src="assets/js/main.js"></script>
+    </body>
+</html>

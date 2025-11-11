@@ -1,0 +1,6 @@
+﻿[
+    { "id": "toyota", "nome": "Toyota" },
+    { "id": "vale", "nome": "Vale" },
+    { "id": "gm", "nome": "General Motors" },
+    { "id": "petrobras", "nome": "Petrobras" }
+]

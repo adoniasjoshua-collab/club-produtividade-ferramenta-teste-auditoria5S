@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Resultado da Auditoria 5S 10X</title>
+        <link rel="icon" href="assets/img/logo.png" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <link rel="stylesheet" href="assets/css/theme.css" />
+        <link rel="stylesheet" href="assets/css/theme-clockify.css" />
+        <link rel="stylesheet" href="assets/css/print.css" media="print" />
+    </head>
+    <body class="resultado-body">
+        <header class="top-bar container">
+            <div class="top-bar__title">
+                <h1>Resultado da Auditoria 5S 10X</h1>
+                <p>Veja o nível de maturidade ajustado e o desempenho por senso.</p>
+            </div>
+            <nav class="nav-actions">
+                <a class="btn ghost" href="index.html">🏠 Início</a>
+                <a class="btn ghost" href="auditoria.html">🧾 Novo Diagnóstico</a>
+                <button type="button" class="btn ghost" data-print>🖨️ Imprimir</button>
+                <button id="btnExportPDF" type="button" class="btn" data-export-report>📤 Exportar PDF</button>
+            </nav>
+        </header>
+
+        <main id="resultado" class="container dashboard" data-report-root>
+            <!-- 
+              [MODIFICADO] Cabeçalho de metadados da auditoria.
+              - Estrutura atualizada para usar IDs específicos nos spans de valor.
+              - Os valores são preenchidos dinamicamente via report.js a partir do auditRecord.
+            -->
+            <header id="audit-meta" class="audit-meta-header" aria-label="Audit metadata" role="group">
+              <div><strong>Auditor:</strong> <span id="metaAuditor"></span></div>
+              <div><strong>Responsável:</strong> <span id="metaResponsible"></span></div>
+              <div><strong>Setor / Área:</strong> <span id="metaArea"></span></div>
+              <div><strong>Data:</strong> <span id="metaDate"></span></div>
+            </header>
+
+            <!-- [MODIFICADO] A maturidade geral agora ocupa a largura total para maior destaque -->
+            <section class="card destaque" id="overallCard">
+                <p>Calculando resultados...</p>
+            </section>
+
+            <!-- [MODIFICADO] O resumo executivo foi movido para dentro de uma nova div de layout e permanece visível apenas na impressão. -->
+            <section id="print-exec-summary" class="print-only" aria-label="Resumo executivo (impresso)">
+              <h2 id="print-summary-title">Resumo Executivo</h2>
+              <p id="print-dynamic-phrase"></p>
+              <ul id="print-highlights"></ul>
+            </section>
+
+            <!-- [MODIFICADO] Wrapper de layout atualizado para usar o novo sistema de grid. -->
+            <div class="results-grid">
+                <section class="card results-col-cards" data-resumo>
+                    <p>Preparando análise por senso...</p>
+                </section>
+
+                <section class="card grafico-card results-col-charts">
+                    <header>
+                        <h2>Desempenho por Senso</h2>
+                        <small>Escala convertida para 0 – 3 pontos</small>
+                    </header>
+                    <div class="grafico-wrapper" data-grafico>
+                        <canvas id="chartSenso" aria-label="Gráfico de barras dos sensos"></canvas>
+                    </div>
+                    <div id="chart-pie-container" class="mt-3" style="min-height:280px; position:relative;">
+                      <canvas id="chart-pie" aria-label="Distribuição por Senso"></canvas>
+                    </div>
+                </section>
+            </div>
+
+            <!-- [MODIFICADO] A seção de análise agora ocupa a largura total para melhor leitura -->
+            <section class="card analise-card-container">
+                <h2>📋 Análise e Recomendações</h2>
+                <div id="analise-detalhada">
+                    <p>Gerando análises detalhadas...</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="rodape container">
+            <div class="links-extra">
+                <a href="https://adoniasjoshua-collab.github.io/produtividade10xeinfluenciabr/" target="_blank" rel="noopener noreferrer">Combo Produtividade 10X</a>
+                <a href="https://hotm.art/Q7nwNOpa" target="_blank" rel="noopener noreferrer">Comunidade Impressionadora</a>
+            </div>
+            <p>&copy; 2025 Auditoria 5S 10X · Todos os direitos reservados.</p>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+        <script type="module" src="assets/js/report.js"></script>
+        <script src="assets/js/export.js" defer></script>
+    </body>
+</html>

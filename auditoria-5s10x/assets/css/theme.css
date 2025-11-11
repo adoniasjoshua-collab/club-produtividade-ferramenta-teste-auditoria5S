@@ -1,0 +1,183 @@
+﻿/* General theme overrides and fixes */
+
+body {
+    /* [CORRIGIDO] Aplica o gradiente escuro sobre a imagem de fundo para melhor contraste. */
+    background-image: var(--hero-overlay), url('../img/hero.png.png');
+    background-position: center;
+    background-attachment: fixed;
+}
+/* [NOVO] Estilos definitivos para a seção Hero */
+:root {
+  /* [CORRIGIDO] Apontando para a imagem correta que existe no projeto. */
+  --hero-img: url("../img/hero.png.png");
+  --hero-overlay: linear-gradient(180deg, rgba(0,22,45,.55) 0%, rgba(0,22,45,.35) 50%, rgba(0,22,45,.25) 100%);
+}
+
+/* [NOVO] Aplica a imagem como plano de fundo fixo para toda a página inicial. */
+body.home-page::before {
+  content: "";
+  position: fixed; /* Fixo para cobrir toda a tela, mesmo com rolagem */
+  inset: 0;
+  background-image: var(--hero-overlay), var(--hero-img); /* [CORRIGIDO] Garante que o overlay seja aplicado também aqui. */
+  background-size: cover; /* Cover para preencher a tela */
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+  filter: saturate(1.05) contrast(1.05) brightness(0.8);
+}
+
+.hero {
+  position: relative;
+  isolation: isolate; /* Mantém o contexto de empilhamento local */
+  /* [REMOVIDO] Estilos que transformavam o hero em um banner de largura total. */
+  /* Agora ele se comporta como um container normal, mas transparente. */
+  background: transparent;
+  box-shadow: none;
+  border: none;
+  padding-top: clamp(2rem, 8vh, 6rem); /* Espaçamento superior para o formulário */
+  padding-bottom: clamp(2rem, 8vh, 6rem); /* Espaçamento inferior */
+}
+
+.hero::before {
+  /* [REMOVIDO] A imagem de fundo foi movida para o body.home-page. */
+  display: none;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1; /* Garante que o conteúdo fique sobre o fundo */
+}
+
+[data-theme="dark"] .hero::before {
+  filter: saturate(1.1) contrast(1.1) brightness(.95);
+}
+
+@media print {
+  .hero::before { display: none !important; }
+  #intro-5s { display: none; }
+}
+
+/* [NOVO] Adiciona um layout de duas colunas para o conteúdo principal do dashboard */
+.dashboard-columns {
+    display: grid;
+    grid-template-columns: 1fr; /* Padrão para mobile */
+    gap: 1.5rem;
+}
+
+@media (min-width: 992px) { /* Aplica o layout de colunas em telas maiores */
+    .dashboard-columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* [NOVO] Adicionado para ocultar o resumo executivo da tela, conforme solicitado. */
+.hide-executive-summary {
+    display: none !important;
+}
+
+/* [NOVO] Adicionado para ocultar a seção de análise de forma não destrutiva. */
+.hide-analysis {
+    display: none !important;
+}
+
+/* [NOVO] Utilitário para permitir que um item de grid ocupe toda a largura. */
+.span-12 {
+    grid-column: 1 / -1 !important;
+}
+
+/* === Results: put CHARTS above CARDS using grid areas (no logic change) === */
+
+/* Trata o container de resultados como um grid e define a ordem visual */
+.results-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* Uma coluna por padrão */
+  grid-template-areas:
+    "charts" /* Área dos gráficos vem primeiro */
+    "cards";  /* Área dos cards vem depois */
+  gap: 1.25rem;
+}
+
+/* Associa as seções existentes às áreas do grid */
+.results-col-charts { grid-area: charts; }
+.results-col-cards { grid-area: cards; }
+
+/* Em telas maiores, ajusta o layout mantendo a ordem */
+@media (min-width: 992px) {
+  .results-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "charts charts"   /* Gráficos ocupam a largura total no topo */
+      "cards  cards";   /* Cards ocupam a largura total abaixo */
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 1rem;
+  }
+}
+
+/* Garante que o comportamento de impressão/PDF não seja alterado */
+@media print {
+  .results-grid {
+    display: block; /* Reverte para o comportamento de bloco padrão na impressão */
+    grid-template-areas: none;
+    grid-template-columns: none;
+  }
+}
+
+/* [NOVO] Garante headroom para o gráfico de barras em telas pequenas */
+.results-col-charts canvas, #barChartContainer canvas {
+    min-height: 360px;
+}
+
+
+/* Tiny anchor link */
+.home-quick-nav { margin: 1.5rem 0; text-align: center; }
+.home-quick-nav .btn-link {
+  text-decoration: none; font-weight: 600; color: var(--accent-color, #2563eb);
+}
+
+.home-quick-nav .btn-link:hover { text-decoration: underline; }
+
+/* 5S section */
+.section-5s { padding: clamp(2rem, 4vw, 3rem) 0; background: var(--bg-soft, #f8fafc); border-top: 1px solid var(--border-color, #e5e7eb); }
+.container-5s { width: min(1100px, 92vw); margin: 0 auto; display: grid; gap: 1.5rem; }
+.section-5s-header h2 { font-size: clamp(1.6rem, 4vw, 2.25rem); margin: 0 0 .25rem; font-weight: 700; }
+.section-5s-header .lead { color: var(--text-secondary, #475569); margin: 0; max-width: 65ch; font-size: clamp(1rem, 2.5vw, 1.1rem); }
+
+/* AIDA microcopy */
+.aida-5s { display: grid; gap: .75rem; }
+.aida-item { display: flex; align-items: center; gap: 0.75rem; border-left: 3px solid var(--accent-color, #2563eb); padding: .75rem; background: var(--card-bg, #fff); border-radius: .375rem; }
+
+/* 5S cards grid */
+.grid-5s { display: grid; grid-template-columns: repeat(5, minmax(180px, 1fr)); gap: .75rem; }
+@media (max-width:1100px){ .grid-5s{ grid-template-columns: repeat(3,1fr); } }
+@media (max-width:680px){ .grid-5s{ grid-template-columns: repeat(2,1fr); } }
+@media (max-width:440px){ .grid-5s{ grid-template-columns: 1fr; } }
+.card-5s {
+  background: var(--card-bg, #fff); border:1px solid var(--border-color, #e5e7eb); border-radius:.75rem;
+  padding:.875rem .9rem; box-shadow: var(--card-shadow, 0 1px 2px rgba(2,6,23,.04));
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card-5s:hover { transform: translateY(-3px); box-shadow: 0 4px 12px var(--card-shadow, rgba(2,6,23,.08)); }
+.card-5s h3{ margin:0 0 .35rem; font-size:1.05rem; font-weight: 600; }
+
+/* CTA */
+.cta-5s{ display:grid; justify-items:center; text-align: center; gap:.5rem; }
+.btn-cta{
+  background: var(--accent-color, #2563eb);
+  color:#fff; font-weight:700; border:0; border-radius:.65rem; padding:.8rem 1.1rem;
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--accent-color) 25%, transparent); cursor:pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+.btn-cta:hover{ background: var(--accent-dark, #1d4ed8); transform: translateY(-2px); box-shadow: 0 10px 25px color-mix(in srgb, var(--accent-color) 30%, transparent); }
+.microcopy{ font-size:.85rem; color:var(--text-secondary,#55627a); }
+
+/* Back-to-top button */
+.btn-to-top{
+  position:fixed; right:clamp(12px,2vw,20px); bottom:clamp(12px,2vw,20px); z-index:60;
+  padding:.65rem .8rem; border-radius:.65rem; border:0;
+  background:var(--accent-color,#2563eb); color:#fff; box-shadow:0 8px 18px rgba(2,6,23,.18);
+  cursor:pointer; transition:transform .18s ease, opacity .18s ease;
+  opacity:0; transform:translateY(8px);
+}
+.btn-to-top[aria-hidden="false"]{ opacity:1; transform:translateY(0); }
+.btn-to-top:hover { background: var(--accent-dark, #1d4ed8); }
